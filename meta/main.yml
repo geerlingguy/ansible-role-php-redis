@@ -16,6 +16,10 @@ galaxy_info:
     - name: Ubuntu
       versions:
         - all
+        - resolute
+    - name: RedHat
+      versions:
+        - 10
   galaxy_tags:
     - database
     - web
